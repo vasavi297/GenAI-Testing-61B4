@@ -1,0 +1,12 @@
+{
+ "id": "TC_001",
+ "title": "Verify the login functionality",
+ "preconditions": "User should be registered",
+ "steps": [
+  "Open the application",
+  "Enter valid username and password",
+  "Click on login button"
+ ],
+ "priority": "High",
+ "expected result": "Login Success Message should be displayed"
+}
